@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 釜山－福岡 夏日夏季之旅</title>
+    <style>
+        :root {
+            --primary: #2b6cb0;
+            --busan: #319795;
+            --fukuoka: #dd6b20;
+            --ship: #4a5568;
+            --bg: #f7fafc;
+            --card-bg: #ffffff;
+            --text: #2d3748;
+            --accent: #e53e3e;
+            --highlight: #fefcbf;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); padding-bottom: 30px; line-height: 1.5; }
+        
+        /* Header */
+        header { background: linear-gradient(135deg, #1a365d, #2b6cb0); color: white; padding: 20px 15px; text-align: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.15); }
+        header h1 { font-size: 1.3rem; margin-bottom: 5px; letter-spacing: 1px; }
+        header p { font-size: 0.85rem; opacity: 0.9; }
+
+        /* Nav Pills */
+        .day-nav { display: flex; overflow-x: auto; padding: 10px; background: white; border-bottom: 1px solid #e2e8f0; -webkit-overflow-scrolling: touch; }
+        .day-nav a { flex: 0 0 auto; padding: 6px 14px; margin-right: 8px; background: #edf2f7; color: var(--text); text-decoration: none; border-radius: 20px; font-size: 0.85rem; font-weight: bold; }
+        .day-nav a.active { background: var(--primary); color: white; }
+
+        /* Main Content */
+        .container { padding: 12px; max-width: 600px; margin: 0 auto; }
+        
+        .day-card { background: var(--card-bg); border-radius: 12px; margin-bottom: 20px; padding: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); border-top: 5px solid var(--primary); }
+        .day-card.busan { border-top-color: var(--busan); }
+        .day-card.fukuoka { border-top-color: var(--fukuoka); }
+        .day-card.ship { border-top-color: var(--ship); }
+
+        .day-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; border-bottom: 1px solid #edf2f7; padding-bottom: 8px; }
+        .day-title { font-size: 1.1rem; font-weight: bold; }
+        .day-date { font-size: 0.8rem; color: #718096; }
+
+        .tag { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; color: white; margin-bottom: 8px; }
+        .tag.busan { background-color: var(--busan); }
+        .tag.fukuoka { background-color: var(--fukuoka); }
+        .tag.ship { background-color: var(--ship); }
+
+        .hotel-info { background: #f7fafc; border-left: 3px solid #cbd5e0; padding: 8px 12px; font-size: 0.82rem; margin-bottom: 12px; border-radius: 0 6px 6px 0; }
+        
+        /* Timeline */
+        .timeline { position: relative; padding-left: 18px; }
+        .timeline::before { content: ''; position: absolute; left: 4px; top: 5px; bottom: 5px; width: 2px; background: #e2e8f0; }
+        
+        .item { position: relative; margin-bottom: 12px; font-size: 0.9rem; }
+        .item::before { content: ''; position: absolute; left: -18px; top: 6px; width: 8px; height: 8px; border-radius: 50%; background: #a0aec0; }
+        .item.highlight::before { background: var(--accent); }
+        
+        .time { font-size: 0.75rem; font-weight: bold; color: #4a5568; display: block; }
+        .desc { margin-top: 2px; }
+        
+        /* Special Badge */
+        .badge-reserved { background-color: #feebc8; color: #c05621; padding: 2px 6px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-top: 2px; }
+        .badge-mission { background-color: #fed7d7; color: #9b2c2c; padding: 2px 6px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; display: inline-block; margin-top: 2px; }
+        
+        /* Quick Links */
+        .footer-note { text-align: center; font-size: 0.8rem; color: #a0aec0; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🚢 釜山－福岡夏日之旅</h1>
+    <p>2026/07/22 (三) － 07/29 (三)</p>
+</header>
+
+<div class="day-nav">
+    <a href="#d1">7/22 三</a>
+    <a href="#d2">7/23 四</a>
+    <a href="#d3">7/24 五</a>
+    <a href="#d4">7/25 六</a>
+    <a href="#d5">7/26 日</a>
+    <a href="#d6">7/27 一</a>
+    <a href="#d7">7/28 二</a>
+    <a href="#d8">7/29 三</a>
+</div>
+
+<div class="container">
+
+    <!-- Day 1 -->
+    <div class="day-card busan" id="d1">
+        <span class="tag busan">釜山 Day 1</span>
+        <div class="day-header">
+            <div class="day-title">台北 ✈️ 釜山海雲台</div>
+            <div class="day-date">7/22（三）</div>
+        </div>
+        <div class="hotel-info">🏨 住宿：Family Hotel & Arbol（海雲台）</div>
+        <div class="timeline">
+            <div class="item"><span class="time">15:45 - 19:00</span><span class="desc">桃園機場 T1 ✈️ 金海國際機場 (CI186)</span></div>
+            <div class="item"><span class="time">晚上</span><span class="desc">飯店 Check-in & 晚餐：Matchandeul Wang Sogeum Gui 燒肉（海雲台，營業至23:00）</span></div>
+        </div>
+    </div>
+
+    <!-- Day 2 -->
+    <div class="day-card busan" id="d2">
+        <span class="tag busan">釜山 Day 2</span>
+        <div class="day-header">
+            <div class="day-title">海雲台觀光列車 & 青沙浦</div>
+            <div class="day-date">7/23（四）</div>
+        </div>
+        <div class="hotel-info">🏨 住宿：Family Hotel & Arbol（海雲台）</div>
+        <div class="timeline">
+            <div class="item"><span class="time">晨跑</span><span class="desc">冬柏公園跑步</span></div>
+            <div class="item"><span class="time">10:00</span><span class="desc">海岸列車：尾浦 ➡️ 松亭（第3梯次，建議提前15-20分排隊靠海位）</span></div>
+            <div class="item"><span class="time">11:00</span><span class="desc">午餐：31公分海鮮刀削麵 / 松亭集冷麵</span></div>
+            <div class="item"><span class="time">下午</span><span class="desc">竹島公園 散步看海 ➡️ 青沙浦（韓版灌籃高手平交道、踏石觀景台、紅白燈塔、海景咖啡廳）</span></div>
+            <div class="item"><span class="time">18:30 - 19:00</span><span class="desc">天空膠囊列車：青沙浦 ➡️ 尾浦（第21梯次）</span></div>
+            <div class="item"><span class="time">晚餐</span><span class="desc">青沙浦烤扇貝</span></div>
+        </div>
+    </div>
+
+    <!-- Day 3 -->
+    <div class="day-card busan" id="d3">
+        <span class="tag busan">釜山 Day 3</span>
+        <div class="day-header">
+            <div class="day-title">白淺灘文化村 & 影島景觀</div>
+            <div class="day-date">7/24（五）</div>
+        </div>
+        <div class="hotel-info">🏨 住宿：Aventree Hotel Busan（南浦洞）</div>
+        <div class="timeline">
+            <div class="item"><span class="time">晨跑</span><span class="desc">飯店 ➡️ 影島大橋 ➡️ 釜山大橋（約4.5-5公里）</span></div>
+            <div class="item"><span class="time">08:00</span><span class="desc">早午餐：Working Holiday Haeundae</span></div>
+            <div class="item"><span class="time">上午</span><span class="desc">搭車前往 Aventree Hotel 寄放行李 ➡️ 前往白淺灘文化村</span></div>
+            <div class="item"><span class="time">17:00</span><span class="desc">晚餐：味讚王燒肉 富平店（現場排隊，17:00開）</span></div>
+            <div class="item"><span class="time">晚上</span><span class="desc">富平罐頭夜市 / 釜山塔夜景</span></div>
+        </div>
+    </div>
+
+    <!-- Day 4 -->
+    <div class="day-card busan" id="d4">
+        <span class="tag busan">釜山 Day 4</span>
+        <div class="day-header">
+            <div class="day-title">南浦洞商圈購物 & 桑拿</div>
+            <div class="day-date">7/25（六）</div>
+        </div>
+        <div class="hotel-info">🏨 住宿：Aventree Hotel Busan（南浦洞）</div>
+        <div class="timeline">
+            <div class="item"><span class="time">晨跑</span><span class="desc">龍頭山公園跑步</span></div>
+            <div class="item"><span class="time">上午</span><span class="desc">富平罐頭市場 / 國際市場 逛街（採買/LLOYD飾品/Arencia）</span></div>
+            <div class="item"><span class="time">下午</span><span class="desc">樂天超市 (光復店) 採買 / Didier Dubot 專櫃</span></div>
+            <div class="item"><span class="time">傍晚</span><span class="desc">渣嘎其桑拿放鬆（可Klook訂票）</span></div>
+        </div>
+    </div>
+
+    <!-- Day 5 -->
+    <div class="day-card ship" id="d5">
+        <span class="tag ship">搭船過夜 Day 5</span>
+        <div class="day-header">
+            <div class="day-title">草梁故事路 ➡️ 新山茶花號前往福岡</div>
+            <div class="day-date">7/26（日）</div>
+        </div>
+        <div class="hotel-info">🚢 住宿：新山茶花號（New Camellia，睡船上）</div>
+        <div class="timeline">
+            <div class="item"><span class="time">日間</span><span class="desc">草梁故事路 散步</span></div>
+            <div class="item"><span class="time">午晚餐</span><span class="desc">Lee Jae Mo Pizza (釜山站店) 披薩</span></div>
+            <div class="item"><span class="time">16:30 - 18:30</span><span class="desc">釜山港國際旅客航站大樓 辦理登船手續</span></div>
+        </div>
+    </div>
+
+    <!-- Day 6 -->
+    <div class="day-card fukuoka" id="d6">
+        <span class="tag fukuoka">福岡 Day 6</span>
+        <div class="day-header">
+            <div class="day-title">福岡塔限量搶購 ➡️ 博多市區</div>
+            <div class="day-date">7/27（一）</div>
+        </div>
+        <div class="hotel-info">🏨 住宿：The OneFive Terrace Fukuoka（天神/中洲）</div>
+        <div class="timeline">
+            <div class="item"><span class="time">07:30</span><span class="desc">抵達博多港，辦理入境</span></div>
+            <div class="item"><span class="time">08:15</span><span class="desc">計程車前往飯店寄放行李</span></div>
+            <div class="item highlight"><span class="time">08:45 - 09:30</span><span class="desc">🚀 **極速衝刺**：計程車直達福岡塔門口排隊！<br><span class="badge-mission">重點任務：搶前100名向日葵限定明信片！</span></span></div>
+            <div class="item"><span class="time">10:00</span><span class="desc">早餐：BOUL'ANGE 好吃麵包店 / 咖啡</span></div>
+            <div class="item"><span class="time">11:00</span><span class="desc">博多阪急 / Nintendo / AMU PLAZA (Tokyu Hands)</span></div>
+            <div class="item"><span class="time">14:00</span><span class="desc">真言宗 東長寺 (博多大佛)</span></div>
+            <div class="item highlight"><span class="time">19:00</span><span class="desc">晚餐：鰻魚四代目菊川 <span class="badge-reserved">已預約：Chen Yun</span></span></div>
+        </div>
+    </div>
+
+    <!-- Day 7 -->
+    <div class="day-card fukuoka" id="d7">
+        <span class="tag fukuoka">福岡 Day 7</span>
+        <div class="day-header">
+            <div class="day-title">公園散步 ➡️ 天神商圈大採購</div>
+            <div class="day-date">7/28（二）</div>
+        </div>
+        <div class="hotel-info">🏨 住宿：The OneFive Terrace Fukuoka（天神/中洲）</div>
+        <div class="timeline">
+            <div class="item highlight"><span class="time">10:00</span><span class="desc">早午餐：Robata no Ito Okashi 炉端ノいとおかし <span class="badge-reserved">已預約：YN7CJS</span></span></div>
+            <div class="item"><span class="time">中午</span><span class="desc">舞鶴公園 / 大濠公園 散步（遠眺向日葵點燈塔景）</span></div>
+            <div class="item highlight"><span class="time">14:00</span><span class="desc">天神商圈大採買：<br>• LE LABO（搶購 30ml 香水 + 免費現場刻字）<br>• 天神 PARCO（5樓找機能隨身包 / 雜貨）<br>• 岩田屋百貨</span></div>
+            <div class="item highlight"><span class="time">17:30</span><span class="desc">晚餐：Gyukatsu Motomura 炸牛排 (天神南店) <span class="badge-reserved">已預約：VEK59G</span></span></div>
+            <div class="item"><span class="time">19:00 - 20:00</span><span class="desc">天神地下街（20:00打烊，優雅逛街/飾品/包包）</span></div>
+            <div class="item"><span class="time">20:30</span><span class="desc">🌟 觀賞向日葵點燈秀（搭公車去百道海濱公園沙灘）</span></div>
+        </div>
+    </div>
+
+    <!-- Day 8 -->
+    <div class="day-card fukuoka" id="d8">
+        <span class="tag fukuoka">福岡 Day 8</span>
+        <div class="day-header">
+            <div class="day-title">博多神社巡禮 ➡️ 台北</div>
+            <div class="day-date">7/29（三）</div>
+        </div>
+        <div class="timeline">
+            <div class="item"><span class="time">08:00</span><span class="desc">早午餐：Bread, Espresso & Hakata &&（需排隊）</span></div>
+            <div class="item"><span class="time">09:00</span><span class="desc">櫛田神社 參拜 ➡️ 上川端通商店街</span></div>
+            <div class="item"><span class="time">15:00</span><span class="desc">飯店取行李 ➡️ 搭計程車前往福岡機場</span></div>
+            <div class="item"><span class="time">16:00</span><span class="desc">福岡機場免稅店採買（REC Coffee 豆、伴手禮）</span></div>
+            <div class="item"><span class="time">21:00 - 22:30</span><span class="desc">福岡機場 ✈️ 桃園機場 T2 (CI117)</span></div>
+        </div>
+    </div>
+
+    <div class="footer-note">
+        <p>祝 2026 釜山－福岡之旅圓滿順利！🎉</p>
+    </div>
+
+</div>
+
+</body>
+</html>
